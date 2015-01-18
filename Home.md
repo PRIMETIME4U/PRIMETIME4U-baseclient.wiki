@@ -1,5 +1,7 @@
 Welcome to the PRIMETIME4U Client wiki!
 
+This Android application, which adopts Material Design, provide to the end user some suggestions about which movie he/she should watch every night. The app also reminds the user to provide a feedback (like/dislike) about seen movies, allows the user to select some favourite genres/artists and keeps a list of movies already watched (and liked), in order build a simple user profiling which will be used to provide always the better suggestions. 
+
 [Server Repository](https://github.com/PRIMETIME4U/PRIMETIME4U-server)
 
 [Client Repository](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient)
