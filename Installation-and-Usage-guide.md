@@ -1,5 +1,5 @@
 ##Installation and Usage guide
-The app is Android based, so it's sufficient to install it by downloading the .apk from the link provided in the main page of the wiki. (Make sure that your device has permission for external .apk enabled)
+The app is Android based, so it's sufficient to install it by downloading the .apk from the link provided in the main page of the wiki. (Make sure that your device has permission for unknown-sources .apk enabled)
 
 The app will identify each user by the account associated to the device, without any boring login mechanism.
 For first installation, the app will show a brief tutorial with the main goals of the application
