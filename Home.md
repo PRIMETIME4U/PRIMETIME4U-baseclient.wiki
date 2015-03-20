@@ -14,6 +14,8 @@ This non invasive system allows us to keep trace of users' tastes and provide th
 ###UI & UX
 The interface is minimal, based on material design, with cards, tabs and very few buttons, and no hard-to-find features. Clear and focused.
 
+###Links
+
 [PRIMETIME4U Server](https://github.com/PRIMETIME4U/PRIMETIME4U-server)
 
 
@@ -21,7 +23,7 @@ The interface is minimal, based on material design, with cards, tabs and very fe
 
 Google Technologies for Cloud and Web Development - Rome 2014/2015
 
-## Milestones Presentations
+## Milestones Presentations links
 * [Presentation](https://docs.google.com/presentation/d/19qKrPd4RucjXbaYAIZSWszlza7LIScu43dSb3Ocs0Ho/edit?usp=sharing)
 * [First Milestone - Proof of Concept](https://docs.google.com/presentation/d/1H3YqDTtFXiGIQH8ecC3wZh0_IsNmkk-EFlov9rLRiZs/edit?usp=sharing)
 * [Second Milestone - Release Candidate](https://docs.google.com/presentation/d/1kWeeZnHb7-r61PwAKrXXs_ju91rtxJQp4NqhB4pkPWM/edit?usp=sharing)
