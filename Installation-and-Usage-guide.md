@@ -1,1 +1,16 @@
-##Installation guide
+##Installation and Usage guide
+The app is Android based, so it's sufficient to install it by downloading the .apk from the link provided in the main page of the wiki. (Make sure that your device has permission for external .apk enabled)
+
+The app will identify each user by the account associated to the device, without any boring login mechanism.
+For first installation, the app will show a brief tutorial with the main goals of the application
+
+The core of the application is based on three sections:
+
+- Proposal section
+Each day will show a list of movies chosen by our server according to your tastes. We will ask for some favourite genres in the first launch of the app in order to start the user profiling mechanism
+
+- Tastes section
+Keeps a list with the favourite movies/actors/genres of the user. It provides a search bar for adding other tastes.
+
+- Watched section
+The list of the movies that you've watched. Each movie in this section is, graphically, a card which will show the title and the poster of the movie, with a clickable heart, which is a switch button for indicate "I like it" or "I dislike it"
