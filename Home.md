@@ -5,6 +5,14 @@
 ### What is it?
 PRIMETIME4U is an app that simply helps you choosing your movie for your evening. It collects your tastes and finds for you the best movies of the evening.
 
+###How does it work?
+PRIMETIME4U scraps various tv-guide sites, and provides you a list of movies which are planned to be on-air every evening.
+The app also provides informations about the movies, and tries to collect as many feedbacks as possible from the users, by inviting them to add their favourite genres, actors and movies through a simple search bar, and inviting them to click on "I'll watch" an user select to watch one of the suggested movies.
+Each day, we will also ask to the user if he/she watched the selected movie last night.
+This non invasive system allows us to keep trace of users' tastes and provide them more accurate proposals according to their choices.
+
+###UI & UX
+The interface is minimal, based on material design, with cards, tabs and very few buttons, and no hard-to-find features. Clear and focused.
 
 [PRIMETIME4U Server](https://github.com/PRIMETIME4U/PRIMETIME4U-server)
 
