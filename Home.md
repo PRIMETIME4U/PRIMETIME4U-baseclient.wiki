@@ -1,19 +1,22 @@
-Welcome to the PRIMETIME4U Client wiki!
+## PRIMETIME4U
 
-This Android application, which adopts Material Design, provide to the end user some suggestions about which movie he/she should watch every night. The app also reminds the user to provide a feedback (like/dislike) about seen movies, allows the user to select some favourite genres/artists and keeps a list of movies already watched (and liked), in order build a simple user profiling which will be used to provide always the better suggestions. 
+*The only app that allows you to plop down to the couch and simply enjoy a movie.*
 
-[Server Repository](https://github.com/PRIMETIME4U/PRIMETIME4U-server)
+### What is it?
+PRIMETIME4U is an app that simply helps you choosing your movie for your evening. It collects your tastes and finds for you the best movies of the evening.
 
-[Client Repository](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient)
 
-- We have set our project description into README of our server/client repos, including links to our presentations and, as a funny extra, a free simple web API (in our server README) to read movie schedule for every evening.
+[PRIMETIME4U Server](https://github.com/PRIMETIME4U/PRIMETIME4U-server)
 
-- We have our feature list roadmap implemented as group of issues on the GitHub Issue page of each repository (server and client)
 
-- Our app could be tested by downloading the alpha .apk (in constant upgrading) 
+[DIRECT DOWNLOAD LINK .apk](https://raw.githubusercontent.com/PRIMETIME4U/PRIMETIME4U-baseclient/master/app/app-debug.apk)
 
-- Our app design follows the initial mockup (links below)
+Google Technologies for Cloud and Web Development - Rome 2014/2015
 
-[Mockup link](https://drive.google.com/folderview?id=0Bz5f9WmnfZpBZXQzS2c1TGZOVUE&usp=sharing)
+## Milestones Presentations
+* [Presentation](https://docs.google.com/presentation/d/19qKrPd4RucjXbaYAIZSWszlza7LIScu43dSb3Ocs0Ho/edit?usp=sharing)
+* [First Milestone - Proof of Concept](https://docs.google.com/presentation/d/1H3YqDTtFXiGIQH8ecC3wZh0_IsNmkk-EFlov9rLRiZs/edit?usp=sharing)
+* [Second Milestone - Release Candidate](https://docs.google.com/presentation/d/1kWeeZnHb7-r61PwAKrXXs_ju91rtxJQp4NqhB4pkPWM/edit?usp=sharing)
 
-[Alpha-version of Android app, will be in constant upgrade](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient/blob/master/app/app-debug.apk)
+## Author
+Claudio Pastorini, Dorel Coman, Giovanni Colonna, Marius Ionita
