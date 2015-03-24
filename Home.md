@@ -18,8 +18,8 @@ The interface is minimal, based on material design, with cards, tabs and very fe
 We have done our best to respect our initial mockups.
 [Mockup link](https://drive.google.com/folderview?id=0Bz5f9WmnfZpBZXQzS2c1TGZOVUE&usp=sharing)
 
-Go in our usage page to see screenshots from the app!
-[Usage link](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient/wiki/Installation-and-Usage-guide)
+Go in our [usage guide page](https://github.com/PRIMETIME4U/PRIMETIME4U-baseclient/wiki/Installation-and-Usage-guide) to see more screenshots from the app!
+
 
 ###Links
 
