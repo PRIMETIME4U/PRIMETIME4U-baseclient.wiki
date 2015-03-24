@@ -1,7 +1,8 @@
 ##Installation and Usage guide
 
 ###Installation details
-The app is Android based, so it's sufficient to install it by downloading the .apk from the link provided in the main page of the wiki. **(Make sure that your device has permission for unknown-sources .apk enabled)**
+The app is Android based, so it's sufficient to install it by [downloading the .apk](https://raw.githubusercontent.com/PRIMETIME4U/PRIMETIME4U-baseclient/master/app/app-debug.apk)
+ **(Make sure that your device has permission for unknown-sources .apk enabled)**
 
 ###Usage
 The app will identify each user by the account associated to the device, without any boring login mechanism.
