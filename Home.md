@@ -15,6 +15,8 @@ This non invasive system allows us to keep trace of users' tastes and provide th
 
 ###UI & UX
 The interface is minimal, based on material design, with cards, tabs and very few buttons, and no hard-to-find features. Clear and focused.
+We have done our best to respect our initial mockups.
+[Mockup link](https://drive.google.com/folderview?id=0Bz5f9WmnfZpBZXQzS2c1TGZOVUE&usp=sharing)
 
 ###Links
 
