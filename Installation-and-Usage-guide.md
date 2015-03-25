@@ -23,4 +23,4 @@ Keeps a list with the favourite movies/actors/genres of the user. It provides a 
 - Watched section
 The list of the movies that you've watched. Each movie in this section is, graphically, a card which will show the title and the poster of the movie, with a clickable heart, which is a switch button for indicate "I like it" or "I dislike it"
 
-//add app screenshots
+![](http://i62.tinypic.com/2rh34fo.png)
