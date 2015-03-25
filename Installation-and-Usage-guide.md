@@ -10,7 +10,7 @@ Min. requirements:  Android 2.3.3 Gingerbread device
 The app will identify each user by the account associated to the device, without any boring login mechanism.
 For first installation, the app will show a brief tutorial with the main goals of the application and provides to the user the possibility of choosing some movie genre, in order to build a base of tastes for his proposals, and reduce the effects of a cold-start user profiling.
 
-//add tutorial image here
+![](http://i59.tinypic.com/i2ufxg.png)
 
 The core of the application is based on three sections:
 
@@ -23,4 +23,3 @@ Keeps a list with the favourite movies/actors/genres of the user. It provides a 
 - Watched section
 The list of the movies that you've watched. Each movie in this section is, graphically, a card which will show the title and the poster of the movie, with a clickable heart, which is a switch button for indicate "I like it" or "I dislike it"
 
-![](http://i62.tinypic.com/2rh34fo.png)
