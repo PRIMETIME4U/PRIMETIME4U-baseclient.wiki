@@ -1,6 +1,9 @@
 General architectural overview - Android application
 
 
+Please, for further detailed documentation, check the code manually.
+
+
 ### TUTORIAL ACTIVITY
  - Registers the user using the device email.
  - Registers the user to google cloud message service for receiving notifications
