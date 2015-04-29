@@ -8,7 +8,8 @@ General architectural overview - Android application
  - Upload of genres (if user selects)
 
 ### MAIN ACTIVITY
- - Container for fragments:
+composed by:
+
 ### PROPOSAL FRAGMENT
     - Downloads and shows movie proposals and draws result with Material Design cards
 ### TASTES FRAGMENT
@@ -18,7 +19,7 @@ General architectural overview - Android application
     - Downloads and shows users' already-watched movie list
     - Provides to the user the possibility to add a movie into taste list
 
-### PREFERENCE ACTIVITY
+### PREFERENCES ACTIVITY
  - Shows preferences (settings) of the user
  - Uploads preferences of user
 
